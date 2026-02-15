@@ -46,9 +46,9 @@ bitcoin = "0.26"
 electrum-client = { version = "0.6", optional = true }
 # Rust language
 lazy_static = "1.4"
-nix = { version = "0.19", optional = true }
+nix = { version = "0.20", optional = true }
 chrono = "0.4"
-diesel = { version = "1.4", optional = true, features = ["sqlite", "uuid", "numeric", "chrono"] }
+diesel = { version = "2.2", optional = true, features = ["sqlite", "uuid", "numeric", "chrono"] }
 hammersbald = { version = "2.4", optional = true }
 # Serialization & parsing
 serde_crate = { package = "serde", version = "1", features = ["derive"], optional = true }
